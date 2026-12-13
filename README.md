@@ -1,4 +1,4 @@
-# SEISMO-GUARD Quakes
+# GEO-GUARD Quakes
 
 Simple earthquake & volcano explorer for Sumatra and Java, with infrastructure-exposure screening.
 
